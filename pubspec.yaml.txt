@@ -1,0 +1,14 @@
+name: studynoodle_mindlog
+description: "StudyNoodle - Pomodoro Focus Timer, Living Garden & Study Planner."
+publish_to: 'none'
+version: 2.0.11+11
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
